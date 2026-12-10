@@ -3,6 +3,11 @@
   "meta_description": "",
   "sections": [
     {
+      "type": "responsive-banner",
+      "img": "/img/uploads/frete1.png",
+      "mobile_img": "/img/uploads/frete12.png"
+    },
+    {
       "type": "banners-grid",
       "banners": [
         {
